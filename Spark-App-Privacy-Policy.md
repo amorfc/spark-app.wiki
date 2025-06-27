@@ -53,12 +53,6 @@
   <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">5. Content Moderation and Removal</h2>
   <p>Spark reserves the right to review, delete, suspend, or edit user content. Reported content will be reviewed and removed if necessary.</p>
 
-  <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">6. Account Deletion</h2>
-  <p>Users have the right to permanently delete their account and all associated data. This can be done directly from the app in the Profile > Settings section. Upon deletion, your data will be removed from our servers within 24 hours.</p>
-
-  <p>To maintain a safe environment, Spark uses automated filters and manual review to detect and restrict objectionable or harmful content. Content that violates our guidelines may be removed without notice. Users can also report content they find inappropriate.</p>
-
-
   <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">6. Privacy and Personal Data</h2>
   <p>Personal data is processed in accordance with Turkey’s Personal Data Protection Law (KVKK). See Privacy Policy for details.</p>
 
@@ -68,10 +62,18 @@
   <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">8. Agreement Changes</h2>
   <p>Service terms may be updated at any time. Changes will be published within the application.</p>
 
-  <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">9. Governing Law</h2>
+  <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">9. Account Deletion</h2>
+  <p>Users have the right to permanently delete their account and all associated data. This can be done directly from the app in the Profile > Settings section. Upon deletion, your data will be removed from our servers within 24 hours.</p>
+
+  <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">10. User Reporting and Blocking</h2>
+<p>Spark provides in-app tools for users to report objectionable content or behavior and to block other users. Reports are reviewed promptly, and necessary actions, including content removal and user suspension, may be taken within 24 hours in accordance with our community guidelines.</p>
+
+  <p>To maintain a safe environment, Spark uses automated filters and manual review to detect and restrict objectionable or harmful content. Content that violates our guidelines may be removed without notice. Users can also report content they find inappropriate.</p>
+
+  <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">11. Governing Law</h2>
   <p>This agreement is governed by the laws of the Republic of Turkey. Disputes will be resolved in Istanbul Anadolu Courts.</p>
 
-  <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">10. Contact</h2>
+  <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">12. Contact</h2>
   <p>Email: <a href="mailto:SparkCompanyTR@gmail.com">SparkCompanyTR@gmail.com</a></p>
 
   <div style="margin-top: 24px; font-weight: bold;">
