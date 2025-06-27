@@ -6,7 +6,7 @@ In Spark, you have full control over your content. You can delete your posts, co
 
 1. Open the **Spark** app on your device.
 2. Navigate to the post, comment, or review you want to remove.
-3. Tap the **menu (⋮)** icon next to your content.
+3. Tap delete icon on the card next to your content.
 4. Choose **Delete** and confirm.
 
 The selected content will be permanently removed and will no longer be visible to other users.
