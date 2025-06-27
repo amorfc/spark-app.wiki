@@ -1,7 +1,7 @@
 <body style="font-family: sans-serif; color: #1e293b; background-color: #ffffff; padding: 16px; max-width: 100%; line-height: 1.6; font-size: 14px;">
 
   <h1 style="font-size: 20px; color: #3b82f6; margin-top: 16px;">PRIVACY POLICY (SPARK)</h1>
-  <p><strong>Last Updated:</strong> May 25, 2025</p>
+  <p><strong>Last Updated:</strong> Jun 25, 2025</p>
 
   <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">1. Information We Collect</h2>
   <p>• Location Data: Your real-time location is used to show nearby places.</p>
