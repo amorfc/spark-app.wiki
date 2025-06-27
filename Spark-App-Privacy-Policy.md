@@ -1,7 +1,7 @@
 <body style="font-family: sans-serif; color: #1e293b; background-color: #ffffff; padding: 16px; max-width: 100%; line-height: 1.6; font-size: 14px;">
 
   <h1 style="font-size: 20px; color: #3b82f6; margin-top: 16px;">PRIVACY POLICY (SPARK)</h1>
-  <p><strong>Last Updated:</strong> Jun 25, 2025</p>
+  <p><strong>Last Updated:</strong> May 25, 2025</p>
 
   <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">1. Information We Collect</h2>
   <p>• Location Data: Your real-time location is used to show nearby places.</p>
@@ -73,7 +73,13 @@
   <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">11. Governing Law</h2>
   <p>This agreement is governed by the laws of the Republic of Turkey. Disputes will be resolved in Istanbul Anadolu Courts.</p>
 
-  <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">12. Contact</h2>
+  <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">12. Apple End User License Agreement (EULA)</h2>
+<p>By downloading or using Spark from the Apple App Store, you also agree to Apple's standard End User License Agreement (EULA), available at:
+<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>
+</p>
+
+
+  <h2 style="font-size: 18px; color: #3b82f6; margin-top: 16px;">13. Contact</h2>
   <p>Email: <a href="mailto:SparkCompanyTR@gmail.com">SparkCompanyTR@gmail.com</a></p>
 
   <div style="margin-top: 24px; font-weight: bold;">
